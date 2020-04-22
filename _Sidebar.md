@@ -1,9 +1,9 @@
-[[home]]
-[[general]]
-  * linux
-  * C
-[[rev]]
-[[pwn]]
-[[web]]
-[[forensics]]
-[[crypto]]
+* [[home]]
+* [[general]]
+   * linux
+   * C
+* [[rev]]
+* [[pwn]]
+* [[web]]
+* [[forensics]]
+* [[crypto]]
