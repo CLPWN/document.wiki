@@ -1,4 +1,4 @@
-[[home]
+[[home]]
 [[general]]
   * linux
   * C
